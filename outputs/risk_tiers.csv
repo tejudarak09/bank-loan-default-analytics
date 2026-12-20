@@ -1,0 +1,4 @@
+risk_tier,applicants,bad_credit,avg_credit_amount_dm,total_credit_amount_dm,observed_bad_credit_rate_pct,share_of_applicants_pct
+Low risk (p <= 0.20),459,52,2639.6,1211581,11.33,45.9
+Medium risk (0.20 < p <= 0.40),219,72,3203.3,701530,32.88,21.9
+High risk (p > 0.40),322,176,4217.8,1358147,54.66,32.2

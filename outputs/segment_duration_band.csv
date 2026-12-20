@@ -1,0 +1,5 @@
+segment,applicants,bad_credit,avg_credit_amount_dm,avg_duration_months,bad_credit_rate_pct,share_of_applicants_pct
+<=12 months,359,76,1811.4,9.9,21.17,35.9
+13-24 months,411,122,2923.7,20.4,29.68,41.1
+25-36 months,143,57,5273.6,33.2,39.86,14.3
+37+ months,87,45,7645.8,48.7,51.72,8.7

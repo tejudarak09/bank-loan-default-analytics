@@ -1,0 +1,56 @@
+feature,coefficient_log_odds,direction
+purpose_Education,0.9331,Increases bad-credit odds
+checking_account_status_No checking account,-0.8958,Decreases bad-credit odds
+credit_history_Critical account / other credits elsewhere,-0.8204,Decreases bad-credit odds
+purpose_Car (used),-0.7456,Decreases bad-credit odds
+savings_account_bonds_< 100 DM,0.6413,Increases bad-credit odds
+property_Unknown / no property,0.626,Increases bad-credit odds
+checking_account_status_< 0 DM,0.618,Increases bad-credit odds
+housing_For free,-0.6035,Decreases bad-credit odds
+housing_Rent,0.5897,Increases bad-credit odds
+employment_since_4 to <7 years,-0.5863,Decreases bad-credit odds
+savings_account_bonds_>= 1000 DM,-0.5821,Decreases bad-credit odds
+purpose_Others,-0.5689,Decreases bad-credit odds
+credit_history_No credits taken / all paid duly,0.5038,Increases bad-credit odds
+other_debtors_guarantors_Guarantor,-0.4912,Decreases bad-credit odds
+purpose_Car (new),0.4611,Increases bad-credit odds
+savings_account_bonds_Unknown / no savings account,-0.4327,Decreases bad-credit odds
+other_installment_plans_Bank,0.3842,Increases bad-credit odds
+employment_since_Unemployed,0.3793,Increases bad-credit odds
+purpose_Repairs,0.3793,Increases bad-credit odds
+other_installment_plans_None,-0.379,Decreases bad-credit odds
+duration_months,0.3529,Increases bad-credit odds
+employment_since_< 1 year,0.346,Increases bad-credit odds
+property_Real estate,-0.3423,Decreases bad-credit odds
+installment_rate_pct_income,0.3345,Increases bad-credit odds
+other_debtors_guarantors_Co-applicant,0.3211,Increases bad-credit odds
+checking_account_status_0 to <200 DM,0.3125,Increases bad-credit odds
+savings_account_bonds_100 to <500 DM,0.3073,Increases bad-credit odds
+purpose_Retraining,-0.3051,Decreases bad-credit odds
+credit_history_All credits at this bank paid duly,0.2976,Increases bad-credit odds
+credit_amount_dm,0.2731,Increases bad-credit odds
+purpose_Radio / television,-0.2048,Decreases bad-credit odds
+property_Building society savings / life insurance,-0.204,Decreases bad-credit odds
+job_Unemployed / unskilled - non-resident,-0.1944,Decreases bad-credit odds
+"telephone_Yes, registered in own name",-0.1681,Decreases bad-credit odds
+other_debtors_guarantors_None,0.1477,Increases bad-credit odds
+telephone_None,0.1456,Increases bad-credit odds
+job_Skilled employee / official,0.1084,Increases bad-credit odds
+employment_since_1 to <4 years,-0.1052,Decreases bad-credit odds
+existing_credits_at_bank,0.1051,Increases bad-credit odds
+property_Car or other,-0.1022,Decreases bad-credit odds
+credit_history_Delay in paying off in the past,-0.087,Decreases bad-credit odds
+credit_history_Existing credits paid duly till now,0.0836,Increases bad-credit odds
+purpose_Furniture / equipment,0.0777,Increases bad-credit odds
+job_Unskilled - resident,0.064,Increases bad-credit odds
+purpose_Business,-0.0571,Decreases bad-credit odds
+checking_account_status_>= 200 DM / salary assignment,-0.0571,Decreases bad-credit odds
+employment_since_>= 7 years,-0.0563,Decreases bad-credit odds
+age_years,-0.0539,Decreases bad-credit odds
+people_liable_for_maintenance,0.0449,Increases bad-credit odds
+savings_account_bonds_500 to <1000 DM,0.0438,Increases bad-credit odds
+other_installment_plans_Stores,-0.0276,Decreases bad-credit odds
+residence_since_years,0.0159,Increases bad-credit odds
+housing_Own,-0.0087,Decreases bad-credit odds
+purpose_Domestic appliances,0.0079,Increases bad-credit odds
+job_Management / self-employed / highly qualified,-0.0004,Decreases bad-credit odds

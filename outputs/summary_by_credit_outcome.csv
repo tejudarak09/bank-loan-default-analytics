@@ -1,0 +1,3 @@
+credit_outcome,applicants,avg_credit_amount_dm,median_credit_amount_dm,avg_duration_months,avg_age_years,total_credit_amount_dm
+Bad credit,300,3938.1,2574.5,24.9,34.0,1181438
+Good credit,700,2985.5,2244.0,19.2,36.2,2089820

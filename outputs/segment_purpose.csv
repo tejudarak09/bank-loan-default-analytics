@@ -1,0 +1,11 @@
+segment,applicants,bad_credit,avg_credit_amount_dm,avg_duration_months,bad_credit_rate_pct,share_of_applicants_pct
+Education,50,22,3180.4,21.1,44.0,5.0
+Others,12,5,8209.3,32.3,41.67,1.2
+Car (new),234,89,3063.0,18.5,38.03,23.4
+Repairs,22,8,2728.1,19.1,36.36,2.2
+Business,97,34,4158.0,26.9,35.05,9.7
+Domestic appliances,12,4,1498.0,16.8,33.33,1.2
+Furniture / equipment,181,58,3067.0,19.3,32.04,18.1
+Radio / television,280,62,2487.7,20.0,22.14,28.0
+Car (used),103,17,5370.2,26.1,16.5,10.3
+Retraining,9,1,1205.9,11.8,11.11,0.9

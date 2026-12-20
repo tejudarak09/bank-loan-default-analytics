@@ -1,0 +1,6 @@
+segment,applicants,bad_credit,avg_credit_amount_dm,avg_duration_months,bad_credit_rate_pct,share_of_applicants_pct
+<=25,190,80,3003.4,20.7,42.11,19.0
+26-35,398,118,3298.7,21.4,29.65,39.8
+36-45,226,55,3529.9,20.9,24.34,22.6
+46-55,115,28,3012.4,19.7,24.35,11.5
+56+,71,19,3430.4,20.5,26.76,7.1

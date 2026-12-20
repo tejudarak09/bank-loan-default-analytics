@@ -1,0 +1,6 @@
+segment,applicants,bad_credit,avg_credit_amount_dm,avg_duration_months,bad_credit_rate_pct,share_of_applicants_pct
+No credits taken / all paid duly,40,25,5305.7,27.9,62.5,4.0
+All credits at this bank paid duly,49,28,3344.9,22.7,57.14,4.9
+Existing credits paid duly till now,530,169,3041.0,20.1,31.89,53.0
+Delay in paying off in the past,88,28,4302.6,26.2,31.82,8.8
+Critical account / other credits elsewhere,293,50,3088.0,19.5,17.06,29.3

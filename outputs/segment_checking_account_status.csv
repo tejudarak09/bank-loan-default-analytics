@@ -1,0 +1,5 @@
+segment,applicants,bad_credit,avg_credit_amount_dm,avg_duration_months,bad_credit_rate_pct,share_of_applicants_pct
+< 0 DM,274,135,3175.2,21.3,49.27,27.4
+0 to <200 DM,269,105,3827.6,22.7,39.03,26.9
+>= 200 DM / salary assignment,63,14,2177.7,17.3,22.22,6.3
+No checking account,394,46,3133.1,20.0,11.68,39.4

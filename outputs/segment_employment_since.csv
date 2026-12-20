@@ -1,0 +1,6 @@
+segment,applicants,bad_credit,avg_credit_amount_dm,avg_duration_months,bad_credit_rate_pct,share_of_applicants_pct
+Unemployed,62,23,4216.8,20.7,37.1,6.2
+< 1 year,172,70,2952.5,19.4,40.7,17.2
+1 to <4 years,339,104,3125.3,20.4,30.68,33.9
+4 to <7 years,174,39,3601.7,23.0,22.41,17.4
+>= 7 years,253,64,3224.6,21.3,25.3,25.3

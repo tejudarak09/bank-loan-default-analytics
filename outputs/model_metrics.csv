@@ -1,0 +1,3 @@
+model,threshold,accuracy,precision_bad_credit,recall_bad_credit,roc_auc,true_negative_good_flagged_good,false_positive_good_flagged_bad,false_negative_bad_flagged_good,true_positive_bad_flagged_bad,cost_matrix_total_5fn_plus_1fp
+Logistic regression @ threshold 0.50,0.5,0.78,0.66,0.55,0.8033,123,17,27,33,152
+Logistic regression @ cost-sensitive threshold 0.15,0.15,0.565,0.3969,0.8667,0.8033,61,79,8,52,119
